@@ -1,0 +1,44 @@
+# Drone Specialization Project
+
+### Section 010 - Team 11
+- Lukas Franzman - (franz233)
+- Michael Valois - (valoi016)
+
+## Write Up
+  - What is the project about? This should be an overview of the whole project, not
+    just your extension
+    
+  - How do you run the simulation? This should also be an overview of the whole
+    project, not just your extension
+    
+  - What does the simulation do specifically? This should be an overview of the
+    entire project and cover individual features such as movement of entities, etc.
+      
+### The New Feature:
+<p>Our new feature adds the option for users to specific extra data about their package, and have correctly qualified drones deliver their package.
+Packages are now able to be given a weight (up to 100) and a marking if they are needed to be kept cold while delivered, or if they are an urgent delivery.
+This is a significantly interesting feature, as it allows for better user simulation as well as introduces more logic into the package-queuing algorithm. This
+neatly layers on top of the existing simulation as it utilizes the same UI, drone infrastructure, and queuing system, while tweaking each to provide a more 
+accurate simulation. We chose the decorator design pattern and modified the factory design pattern to implement this feature. They allowed for a easy 
+integration with the already existing program structure while also providing enough customization to facilitate our feature's requirements.</p>
+
+## UML DIAGRAM
+
+<p>To use our feature, all you need to do is run the program like normal. Once it is up and running and you have connected via the web browser, click 
+the "Schedule Trip" button. This section of the UI hold our changes, as a new "Weight" input paired with the new "Cold" and "Urgent" checkboxes allow for users to 
+specify these classifiers for their package. Once you have marked your package to your liking, submission will cause a drone of the right specification to come and 
+deliver your package.</p>
+
+### Sprint Retrospective:
+<p>The first sprint of our two sprints went by very easily. It consisted of laying the ground-work for our feature; finalizing the UML design and our feature requirements,
+creating all .cc and .h files needed, and creating the decorator files. This sprint was also helped by the mostly independent nature of each task; after a design
+was settled upon, the tasks listed for this sprint could be completed individually and reviewed once complete.</p>
+
+<p>The second sprint turned out to be much harder/time consuming, as this sprint involved plugging in the first sprint's files into the program. The UI task was
+relatively simple, as it involved adding to the already developed package UI. The decorator logic was also implemented fairly easily. The biggest obstacle was the 
+delivery algorithm, as it involved various aspects that all needed to work perfectly. The urgent queue handling paired with the classification-checking cost a great 
+deal of time. This was also paired with the last week of classes, causing a greater lack of time throughout the team. In retrospect, giving the first sprint everything
+but the algorithm and testing would have made for a better management of each sprint, especially with the knowledge of finals week during the second sprint.</p>
+
+### Video Presentation:
+<p>Here is a link to our video presentation.</p>
