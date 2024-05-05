@@ -25,11 +25,6 @@ deliver your package.</p>
   <img width="1000" height="617" src="https://media.github.umn.edu/user/19710/files/1733192c-e00c-4359-b504-7a39ff96161b">
 </p>
 
-#### Docker Image
-<p align="center">
-  https://hub.docker.com/repository/docker/sakul21/team-010-11-finalproject/general
-</p>
-
 ### Sprint Retrospective:
 <p>The first sprint of our two sprints went by very easily. It consisted of laying the ground-work for our feature; finalizing the UML design and our feature requirements,
 creating all .cc and .h files needed, and creating the decorator files. This sprint was also helped by the mostly independent nature of each task; after a design
@@ -41,5 +36,10 @@ delivery algorithm, as it involved various aspects that all needed to work perfe
 deal of time. This was also paired with the last week of classes, causing a greater lack of time throughout the team. In retrospect, giving the first sprint everything
 but the algorithm and testing would have made for a better management of each sprint, especially with the knowledge of finals week during the second sprint.</p>
 
+### Docker Image:
+<p>
+  Here is the link to our Docker Image: https://hub.docker.com/repository/docker/sakul21/team-010-11-finalproject/general
+</p>
+
 ### Video Presentation:
-<p>Here is a link to our video presentation.</p>
+<p>Here is a link to our video presentation: https://youtu.be/aie31U5sbGw</p>
