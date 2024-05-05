@@ -4,6 +4,11 @@
 #include "IEntity.h"
 #include "IStrategy.h"
 
+/**
+ * @class Helicopter
+ * @brief Represents a helicopter in a physical system. Helicopters move using Euler
+ * integration based on a specified velocity and direction.
+ */
 class Helicopter : public IEntity {
  public:
   /**

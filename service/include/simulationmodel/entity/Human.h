@@ -4,6 +4,11 @@
 #include "IEntity.h"
 #include "IStrategy.h"
 
+/**
+ * @class Human
+ * @brief Represents a human in a physical system. Humans can 
+ * move within the environment.
+ */
 class Human : public IEntity {
  public:
   /**

@@ -9,6 +9,7 @@ const container = $("#scene-container")[0];
 const scheduleButton = $("#schedule-button")[0];
 const scheduleForm = $("#schedule-input")[0];
 const scheduleName = $("#schedule-name")[0] as HTMLInputElement;
+const scheduleWeight = $("#schedule-weight")[0] as HTMLInputElement;
 const scheduleStrategy = $("#search-strategy")[0] as HTMLSelectElement;
 const scheduleSubmit = $("#schedule-submit")[0];
 const scheduleError = $("#schedule-error")[0];
@@ -83,6 +84,7 @@ function initScheduler() {
 
   scheduleSubmit.onclick = () => {
     let name = scheduleName.value;
+    let weight = scheduleWeight.value;
     let searchStrat = scheduleStrategy.value;
     scheduleError.innerHTML = "";
     if (name == "")

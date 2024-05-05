@@ -34,10 +34,44 @@
     "command": "CreateEntity",
     "params": {
       "type": "drone",
-      "name": "Drone",
+      "name": "DroneLight",
       "mesh": "assets/model/drone.glb",
       "position": [498.292, 270, -228.623],
       "scale": [0.1, 0.1, 0.1],
+      "rotation": [0, 0, 0, 0],
+      "direction": [1, 0, 0],
+      "speed": 30.0,
+      "radius": 1.0,
+      "start": 2.0,
+      "duration": 2.0,
+      "offset": [0, 0.6, 0]
+    }
+  },
+  {
+    "command": "CreateEntity",
+    "params": {
+      "type": "drone",
+      "name": "DroneMedium",
+      "mesh": "assets/model/drone.glb",
+      "position": [468.292, 270, -248.623],
+      "scale": [0.15, 0.15, 0.15],
+      "rotation": [0, 0, 0, 0],
+      "direction": [1, 0, 0],
+      "speed": 30.0,
+      "radius": 1.0,
+      "start": 2.0,
+      "duration": 2.0,
+      "offset": [0, 0.6, 0]
+    }
+  },
+  {
+    "command": "CreateEntity",
+    "params": {
+      "type": "drone",
+      "name": "DroneHeavy",
+      "mesh": "assets/model/drone.glb",
+      "position": [468.292, 270, -208.623],
+      "scale": [0.2, 0.2, 0.2],
       "rotation": [0, 0, 0, 0],
       "direction": [1, 0, 0],
       "speed": 30.0,

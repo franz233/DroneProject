@@ -9,6 +9,10 @@
 
 class Robot;
 
+/**
+ * @class Package
+ * @brief Represents a package in the system.
+ */
 class Package : public IEntity {
  public:
   /**
