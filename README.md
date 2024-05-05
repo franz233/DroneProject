@@ -22,12 +22,15 @@ neatly layers on top of the existing simulation as it utilizes the same UI, dron
 accurate simulation. We chose the decorator design pattern and modified the factory design pattern to implement this feature. They allowed for a easy 
 integration with the already existing program structure while also providing enough customization to facilitate our feature's requirements.</p>
 
-## UML DIAGRAM
-
 <p>To use our feature, all you need to do is run the program like normal. Once it is up and running and you have connected via the web browser, click 
 the "Schedule Trip" button. This section of the UI hold our changes, as a new "Weight" input paired with the new "Cold" and "Urgent" checkboxes allow for users to 
 specify these classifiers for their package. Once you have marked your package to your liking, submission will cause a drone of the right specification to come and 
 deliver your package.</p>
+
+#### UML Diagram
+<p align="center">
+  <img width="1000" height="617" src="https://media.github.umn.edu/user/19710/files/1733192c-e00c-4359-b504-7a39ff96161b">
+</p>
 
 ### Sprint Retrospective:
 <p>The first sprint of our two sprints went by very easily. It consisted of laying the ground-work for our feature; finalizing the UML design and our feature requirements,
