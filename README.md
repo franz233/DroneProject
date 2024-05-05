@@ -5,15 +5,8 @@
 - Michael Valois - (valoi016)
 
 ## Write Up
-  - What is the project about? This should be an overview of the whole project, not
-    just your extension
-    
-  - How do you run the simulation? This should also be an overview of the whole
-    project, not just your extension
-    
-  - What does the simulation do specifically? This should be an overview of the
-    entire project and cover individual features such as movement of entities, etc.
-      
+<p>This project is designed to simulate an Amazon package delivery service utilizing a network of drones at the University of Minnesota Twin Cities campus. The user is able to submit a package for delivery and choose a drop off location with different drone navigation pattern options. A drone is then dispatched to pick up the package and transport it to the recipient. In order to run the simulation you must build the project using "make -j" at which point you can then run the project by using "./build/bin/transit_service 8081 web/dist/" or "make run". With this done you can use a web browser and navigate to http://127.0.0.1:8081 where you should see a visualization of the simulation. At this point you can begin entering input and simulating deliveries. The simulation takes an initial point within the model of the Twin Cities campus, a name for the package, a movement pattern, and a destination point within the model. A drone is then tasked with moving to the starting point and bringing the package to the secondary point, or if there is no drone available then another is generated. After reaching the secondary point the package is "delivered" and the drone awaits the next user input.</p>
+  
 ### The New Feature:
 <p>Our new feature adds the option for users to specific extra data about their package, and have correctly qualified drones deliver their package.
 Packages are now able to be given a weight (up to 100) and a marking if they are needed to be kept cold while delivered, or if they are an urgent delivery.
